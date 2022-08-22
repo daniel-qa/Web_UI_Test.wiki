@@ -5,5 +5,4 @@ Welcome to the Web_UI_Test wiki!
 
 ```
 xpath=//div[@class='selectClass']//*[text()='tester']
-
 ```
