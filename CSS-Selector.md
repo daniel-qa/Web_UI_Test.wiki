@@ -1,0 +1,22 @@
+## CSS Selectors
+
+```
+
+:first-child 
+
+p:first-child
+Selects every <p> element that is the first child of its parent
+:nth-child(n)
+p:nth-child(2)
+Selects every <p> element that is the second child of its parent
+
+```
+
+
+* ex:
+```
+css=.option-editor-wrap:nth-child(2) .option-editor .w-e-text
+css=.course-classroom-info-header .course-classroom-label:nth-child(3)
+```
+
+
