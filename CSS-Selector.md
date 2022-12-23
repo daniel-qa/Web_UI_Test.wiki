@@ -1,17 +1,17 @@
 ## CSS Selectors
 
+* :first-child 
 ```
-
-:first-child 
-
 p:first-child
+
 Selects every <p> element that is the first child of its parent
-:nth-child(n)
+
+
+* :nth-child(n)
+```
 p:nth-child(2)
 Selects every <p> element that is the second child of its parent
-
 ```
-
 
 * ex:
 ```
