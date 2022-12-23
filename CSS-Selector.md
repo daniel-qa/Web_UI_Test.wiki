@@ -23,4 +23,6 @@ css=.course-classroom-info-header .course-classroom-label:nth-child(3)
 ```
 
 * [:last-child](https://www.w3schools.com/cssref/sel_last-child.php)
-
+```
+p:last-child
+```
