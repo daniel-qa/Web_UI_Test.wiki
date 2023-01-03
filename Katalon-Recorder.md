@@ -10,10 +10,11 @@ storeAttribute    //a[@class='myclass']@href   x
 (Command | Target | Value)
 
 storeValue | id=_application_enquiry_portlet_WAR_morcmsportlet_custId | customerID |
+```
 When I run this, the test log does return this message after that line is run:
 
 [info] Store 'AA12345' into 'customerID'
 But when I try to call the saved value again on a different test case (but the same test suite) in a search engine like this:
-
+```
  echo | ${customerID} | |
 ```
