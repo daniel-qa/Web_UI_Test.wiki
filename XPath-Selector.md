@@ -14,10 +14,11 @@ print driver.find_element_by_xpath("//div[@id='D']/../div[1]").text
 ```
 (//element[@name='D'])[last()]
 ```
-* 也可以不用括號起來
 ```
 xpath=(//div[contains(@class,'platform-item')])[last()]
-
+'''
+* 也可以不用括號起來
+'''
 xpath=//*[contains(@class,'platform-item')][last()]
 ```
 > 間接定位可以直接接著 //
