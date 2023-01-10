@@ -14,6 +14,7 @@ Selects every <p> element that is the first child of its parent
 > 可用於 class 及 element
 ```
 p:nth-child(2)
+
 Selects every <p> element that is the second child of its parent
 ```
 
