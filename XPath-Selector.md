@@ -17,6 +17,7 @@ print driver.find_element_by_xpath("//div[@id='D']/../div[1]").text
 ```
 xpath=(//div[contains(@class,'platform-item')])[last()]
 ```
+> 間接定位可以直接接著 //
 ```
 xpath=//*[contains(@class,'platform-item')][last()]//*[contains(@class,'ivu-icon-md-trash')]
 ```
