@@ -17,3 +17,6 @@ print driver.find_element_by_xpath("//div[@id='D']/../div[1]").text
 ```
 xpath=(//div[contains(@class,'platform-item')])[last()]
 ```
+```
+xpath=//*[contains(@class,'platform-item')][last()]//*[contains(@class,'ivu-icon-md-trash')]
+```
