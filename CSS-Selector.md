@@ -26,3 +26,8 @@ css=.course-classroom-info-header .course-classroom-label:nth-child(3)
 ```
 p:last-child
 ```
+
+* :nth-last-child(1)
+```
+li:nth-last-child(1)
+```
