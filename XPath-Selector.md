@@ -11,18 +11,21 @@ xpath=//div[@class='v-transfer-dom'][2]//input
 print driver.find_element_by_xpath("//div[@id='D']/../div[1]").text
 ```
 ### Select Last Element
+
 ```
 (//element[@name='D'])[last()]
 ```
+
 ```
 xpath=(//div[contains(@class,'platform-item')])[last()]
-'''
+```
 
-* 也可以不用括號起來
+> 也可以不用括號起來
 
-'''
+```
 xpath=//*[contains(@class,'platform-item')][last()]
 ```
+
 > 間接定位可以直接接著 //
 ```
 xpath=//*[contains(@class,'platform-item')][last()]//*[contains(@class,'ivu-icon-md-trash')]
