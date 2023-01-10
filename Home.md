@@ -4,6 +4,7 @@ Welcome to the Web_UI_Test wiki!
 
 ## [CSS Selector](https://github.com/daniel-qa/Web_UI_Test/wiki/CSS-Selector)
 
+## [XPath Selector]()
 
 ## XPath
 
@@ -18,4 +19,9 @@ xpath=//div[@class='v-transfer-dom'][2]//input
 *通過父節點獲取其哥哥節點
 ```
 print driver.find_element_by_xpath("//div[@id='D']/../div[1]").text
+```
+
+* Select Last Element
+```
+(//element[@name='D'])[last()]
 ```
