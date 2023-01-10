@@ -31,3 +31,7 @@ p:last-child
 ```
 li:nth-last-child(1)
 ```
+
+* [title~=beautiful]
+
+Selects all elements with a title attribute value containing the word "beautiful"
