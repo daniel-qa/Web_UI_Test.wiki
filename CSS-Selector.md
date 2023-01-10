@@ -11,7 +11,7 @@ Selects every <p> element that is the first child of its parent
 ```
 
 * nth-child(n)
-> 可用於元件及 class
+> 可用於 class 及 element
 ```
 p:nth-child(2)
 Selects every <p> element that is the second child of its parent
