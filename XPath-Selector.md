@@ -30,3 +30,11 @@ xpath=//*[contains(@class,'platform-item')][last()]
 ```
 xpath=//*[contains(@class,'platform-item')][last()]//*[contains(@class,'ivu-icon-md-trash')]
 ```
+
+### 抓取多個相同 element 的陣例
+```
+xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[13]
+```
+```
+xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[13]/following::button[1]
+```
