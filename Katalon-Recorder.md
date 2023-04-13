@@ -6,8 +6,14 @@
 https://www.w3schools.com/jsref/prop_style_display.asp
 ```
 document.getElementById("myDIV").style.display = "none";
-
 ```
+* js
+```
+ var x = document.getElementsByClassName("example");
+    x[0].innerHTML = "Hello World!";
+```
+
+
 
 ### Store Attribute
 ```
