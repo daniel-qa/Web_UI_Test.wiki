@@ -3,9 +3,9 @@
 ### javascript
 
 * run script
-
+https://www.w3schools.com/jsref/prop_style_display.asp
 ```
-
+document.getElementById("myDIV").style.display = "none";
 
 ```
 
