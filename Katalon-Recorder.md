@@ -8,6 +8,7 @@ document.getElementsByClassName('ivu-icon-md-text')[0].style.display='none';
 
 document.getElementsByClassName('ivu-icon-md-text')[0].style.display='block';
 
+# element 要加 Index，比如: [0]，指定位置，才能執行
 ```
 
 https://www.w3schools.com/jsref/prop_style_display.asp
