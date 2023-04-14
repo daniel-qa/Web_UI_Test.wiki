@@ -1,5 +1,11 @@
 * Python Selenium
 
+### 檢查 Block 的寫法
+```
+element = driver.find_element_by_css_selector(".ivu-icon-md-folder").is_displayed()
+print(element)  # True or False
+```
+
 ### 設定 block
 https://blog.csdn.net/teachskyLY/article/details/85029157
 ```
@@ -18,11 +24,6 @@ driver.execute_script(js)
 
 ### isEnable()、isDisplayed()和isSelected()
 
-> 大神的寫法
-```
-element = driver.find_element_by_css_selector(".ivu-icon-md-folder").is_displayed()
-print(element)  # True or False
-```
 > 說明
 ```
 1、以上三个为布尔类型的函数
