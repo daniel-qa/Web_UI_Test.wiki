@@ -8,4 +8,4 @@ Welcome to the Web_UI_Test wiki!
 
 ### [XPath Selector](https://github.com/daniel-qa/Web_UI_Test/wiki/XPath-Selector)
 
-### [Javascript](https://github.com/daniel-qa/javascript/wiki)
+### [DOM 操作](https://github.com/daniel-qa/javascript/wiki/DOM-%E6%93%8D%E4%BD%9C)
