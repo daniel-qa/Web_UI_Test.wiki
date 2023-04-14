@@ -10,7 +10,7 @@
 element = driver.find_element_by_css_selector(".ivu-icon-md-folder").is_displayed()
 print(element)  # True or False
 ```
-
+> 說明
 ```
 1、以上三个为布尔类型的函数
 2、isEnable用于存储input、select等元素的可编辑状态，可以编辑返回true，否则返回false
