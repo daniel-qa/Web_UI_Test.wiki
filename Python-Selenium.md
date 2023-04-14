@@ -1,6 +1,12 @@
 * Python Selenium
 
 
+### 設定 block
+
+```
+js="document.getElementsByClassName[login_btn][1].style.display='block'"
+driver.execute_script(js)
+```
 
 
 ### isEnable()、isDisplayed()和isSelected()
