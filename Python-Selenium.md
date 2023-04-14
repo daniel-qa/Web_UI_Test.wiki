@@ -1,11 +1,18 @@
 * Python Selenium
 
-
 ### 設定 block
 https://blog.csdn.net/teachskyLY/article/details/85029157
 ```
-js="document.getElementsByClassName[login_btn][1].style.display='block'"
-driver.execute_script(js)
+        # 設定 Block	
+	print("設定 Block")
+	js="document.getElementsByClassName('ivu-icon-md-text')[0].style.display='block';"
+	driver.execute_script(js)
+	
+	print("設定 Block 2")
+	# 設定 Block	
+	js="document.getElementsByClassName('ev-list-operation')[0].getElementsByClassName('ivu-select-dropdown')[0].style.display='block';"
+	driver.execute_script(js)
+	
 ```
 
 
