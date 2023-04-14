@@ -7,3 +7,5 @@ Welcome to the Web_UI_Test wiki!
 ### [CSS Selector](https://github.com/daniel-qa/Web_UI_Test/wiki/CSS-Selector)
 
 ### [XPath Selector](https://github.com/daniel-qa/Web_UI_Test/wiki/XPath-Selector)
+
+### [Javascript](https://github.com/daniel-qa/javascript/wiki)
