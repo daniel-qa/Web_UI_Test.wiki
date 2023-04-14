@@ -3,6 +3,12 @@
 ### javascript
 
 * run script
+```
+document.getElementsByClassName('ivu-icon-md-text')[0].style.display='none';
+
+document.getElementsByClassName('ivu-icon-md-text')[0].style.display='block';
+
+```
 
 https://www.w3schools.com/jsref/prop_style_display.asp
 ```
