@@ -2,7 +2,7 @@ Welcome to the Web_UI_Test wiki!
 
 ### [Katalon Recorder](https://github.com/daniel-qa/Web_UI_Test/wiki/Katalon-Recorder)
 
-### [python selenium]() 
+### [Python Selenium](https://github.com/daniel-qa/Web_UI_Test/wiki/Python-Selenium) 
 
 ### [CSS Selector](https://github.com/daniel-qa/Web_UI_Test/wiki/CSS-Selector)
 
