@@ -7,7 +7,7 @@
 
 > 大神的寫法
 ```
-element = driver.find_element_by_css_selector(".ev-list-operation .ivu-icon-md-folder").is_displayed()
+element = driver.find_element_by_css_selector(".ivu-icon-md-folder").is_displayed()
 print(element)  # True or False
 ```
 
