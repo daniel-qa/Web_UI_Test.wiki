@@ -3,6 +3,12 @@ https://www.w3schools.com/cssref/css_selectors.php
 
 ## CSS Selectors
 
+* 選擇 ID
+```
+#yourId
+
+```
+
 * first-child 
 ```
 p:first-child
