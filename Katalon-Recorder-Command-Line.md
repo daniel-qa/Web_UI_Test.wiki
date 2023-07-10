@@ -1,6 +1,6 @@
 ## Katalon Recorder Command Line
 
-https://www.youtube.com/watch?v=ZmrqojStcpw&t=6s
+https://blog.csdn.net/zyx980524/article/details/118544152
 
 https://www.npmjs.com/package/katalon-recorder-cli
 
