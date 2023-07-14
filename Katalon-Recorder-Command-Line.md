@@ -2,6 +2,10 @@
 
 * [安裝 katalon-recorder-cli](https://www.npmjs.com/package/katalon-recorder-cli)
 
+```
+npm install kr-cli
+```
+
 https://blog.csdn.net/zyx980524/article/details/118544152
 
 
