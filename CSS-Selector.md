@@ -1,6 +1,6 @@
-[Mozilla CSS Selector](https://developer.mozilla.org/zh-TW/docs/Web/CSS/CSS_Selectors)
+[Mozilla CSS Selectors](https://developer.mozilla.org/zh-TW/docs/Web/CSS/CSS_Selectors)
 
-[W3CSchcool CSS Selector](https://www.w3schools.com/cssref/css_selectors.php)
+[W3CSchcool CSS Selectors](https://www.w3schools.com/cssref/css_selectors.php)
 
 > p.s recorder 和 cherome 的版本，可能會造成 selector 寫法上的些微差異，要注意
 
