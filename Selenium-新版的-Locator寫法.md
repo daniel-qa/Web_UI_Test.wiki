@@ -26,6 +26,6 @@ find_element_by_xpath(
 find_element("xpath",
 
 find_element_by_css_selector(
-find_element("CSS_SELECTOR",
+find_element(By.CSS_SELECTOR,
 
 ```
