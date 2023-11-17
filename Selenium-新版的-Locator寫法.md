@@ -1,6 +1,5 @@
 # Selenium 新版的 Locator寫法
 
-
 ```
 網頁資料定位函數	說明
 
@@ -14,3 +13,21 @@ find_element(s)(By.XPATH, “ ”)	使用XPath屬性定位
 find_element(s)(By.CSS_SELECTOR, “ ”)	使用CSS選擇器定位
 ```
 
+* 改寫範例
+
+```
+find_element_by_id(
+find_element("id",
+
+find_elements_by_id(
+find_elements("id",
+
+
+find_element_by_xpath(
+find_element("xpath",
+
+find_element_by_css_selector
+
+find_element("xpath",
+
+```
