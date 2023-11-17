@@ -1,5 +1,7 @@
 Welcome to the Web_UI_Test wiki!
 
+### [Selenium 新版的 Locator寫法]()
+
 ### [Katalon Recorder](https://github.com/daniel-qa/Web_UI_Test/wiki/Katalon-Recorder)
 
 ### [Python Selenium](https://github.com/daniel-qa/Web_UI_Test/wiki/Python-Selenium) 
