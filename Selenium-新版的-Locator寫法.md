@@ -23,7 +23,7 @@ find_elements_by_id(
 find_elements("id",
 
 find_element_by_xpath(
-find_element("xpath",
+find_element(By.XPATH,
 
 find_element_by_css_selector(
 find_element(By.CSS_SELECTOR,
