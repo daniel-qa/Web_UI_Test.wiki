@@ -4,6 +4,17 @@
 
 > p.s recorder 和 cherome 的版本，可能會造成 selector 寫法上的些微差異，要注意
 
+* RF 中執行 javascript ，使用 querySelector 進行 DOM click
+```
+# Execute JavaScript to simulate clicking on an element using CSS selector
+Execute JavaScript  document.querySelector('button[id="myButton"]').click();
+
+# Alternatively, using CSS selector directly
+# Execute JavaScript  document.querySelector('button#myButton').click();
+```
+
+***
+
 ## CSS Selectors
 
 * 選取元素直接子元素  ＇＞＇
