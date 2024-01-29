@@ -4,7 +4,9 @@
 
 ```
 xpath=//*[text()='增加學生']/../..//div[@class='ivu-modal-footer']/button[contains(@class,'ivu-btn-primary')]
+
 # 簡化
+
 xpath=//*[text()='增加學生']/../..//*[contains(@class,'ivu-btn-primary')]
 ```
 
