@@ -4,6 +4,7 @@
 
 ### [Frontend Performance Testing](https://github.com/daniel-qa/Web_UI_Test/wiki/Frontend-Performance-Testing)
 
+### Load Testing
 
 ## Functional Testing
 
