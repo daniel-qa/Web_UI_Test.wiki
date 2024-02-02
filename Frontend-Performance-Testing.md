@@ -14,7 +14,7 @@ WebPageTest:
 功能： 提供關於網站性能的深入報告，包括頁面加載時間、元素加載順序等，並可選擇從不同地點進行測試。
 Pingdom:
 
-網址： Pingdom
+網址： [Pingdom](https://tools.pingdom.com/)
 功能： 提供網站性能監控，包括響應時間、頁面元素大小和響應狀態等。
 GTmetrix:
 
