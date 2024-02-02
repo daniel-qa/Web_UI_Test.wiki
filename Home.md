@@ -1,4 +1,4 @@
-Welcome to the Web_UI_Test wiki!
+# Web Testing
 
 ### [Frontend Performance Testing](https://github.com/daniel-qa/Web_UI_Test/wiki/Frontend-Performance-Testing)
 
