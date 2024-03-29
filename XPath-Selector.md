@@ -15,7 +15,8 @@ xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[2]/followi
 
 * normalize-space(text()) 
 ```
-normalize-space(text()) 在 XPath 中是一个用于规范化文本的函数。它会移除文本开头和结尾的空格，并将文本中间的多个连续空格缩减为单个空格。
+normalize-space(text()) 在 XPath 中是一个用于规范化文本的函数。
+它会移除文本开头和结尾的空格，并将文本中间的多个连续空格缩减为单个空格。
 ```
 
 ## 簡化技巧
