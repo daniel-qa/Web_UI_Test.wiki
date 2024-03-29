@@ -2,10 +2,11 @@
 
 ## 進階 
 
+* 定址
 ```
 xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[2]/following::span[1]
 ```
-
+* 說明
 ```
 (.//*[normalize-space(text()) and normalize-space(.)='取消']) : 这个 XPath 表达式选择所有文本为“取消”的元素。
 
