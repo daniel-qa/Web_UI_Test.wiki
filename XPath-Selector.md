@@ -1,5 +1,17 @@
 # XPath Selector
 
+## 進階 
+
+```
+xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[2]/following::span[1]
+```
+
+
+(.//*[normalize-space(text()) and normalize-space(.)='取消']) : 这个 XPath 表达式选择所有文本为“取消”的元素。
+
+/following::span[1]：这部分选择第一个出现在步骤 1 中选择的元素之后的 <span> 元素。
+
+
 ## 簡化技巧
 
 ```
