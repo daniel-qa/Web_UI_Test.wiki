@@ -6,6 +6,13 @@
 ```
 xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[2]/following::span[1]
 ```
+```
+xpath=(.//*[normalize-space(text()) and normalize-space(.)='學科網'])[1]/following::span[2]
+```
+
+following：選擇當下節點，之後往下的元素（直接往下）
+
+
 * 說明
 ```
 (.//*[normalize-space(text()) and normalize-space(.)='取消']) : 这个 XPath 表达式选择所有文本为“取消”的元素。
