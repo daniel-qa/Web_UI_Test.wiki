@@ -23,6 +23,13 @@ normalize-space(text()) 在 XPath 中是一个用于规范化文本的函数。
 ```
 normalize-space(.)='取消' 是一个 XPath 表达式，它用于匹配当前节点的文本内容，并检查是否等于“取消”。
 ```
+
+* following
+
+```
+/following::span[1]：这部分选择第一个出现在步骤 1 中选择的元素之后的 <span> 元素。
+```
+
 ***
 
 * 这两个XPath表达式确实是不同的，主要是因为它们的起始点不同。
