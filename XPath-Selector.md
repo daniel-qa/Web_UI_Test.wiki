@@ -20,7 +20,7 @@ following：選擇當下節點，之後往下的元素（直接往下）
 /following::span[1]：这部分选择第一个出现在步骤 1 中选择的元素之后的 <span> 元素。
 ```
 
-* normalize-space(text()) 
+* normalize-space(text())  [#](https://developer.mozilla.org/en-US/docs/Web/XPath/Functions/normalize-space)
 ```
 normalize-space(text()) 在 XPath 中是一个用于规范化文本的函数。
 移除文本开头和结尾的空格，将文本中间的多个连续空格缩减为单个空格。
