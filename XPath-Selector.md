@@ -22,7 +22,7 @@ following：選擇當下節點，之後往下的元素（直接往下）
 
 * normalize-space(text())  [#](https://developer.mozilla.org/en-US/docs/Web/XPath/Functions/normalize-space)
 ```
-此normalize-space函數從字串中移除前導和尾隨空白，用單一空格替換空白字元序列，然後傳回結果字串。
+此normalize-space 函數從字串中移除前導和尾隨空白，用單一空格替換空白字元序列，然後傳回結果字串。
 ```
 
 * normalize-space(.)='取消'
