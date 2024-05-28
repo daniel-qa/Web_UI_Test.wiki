@@ -2,6 +2,15 @@
 
 ## 進階 
 
+* 選取最後一個元件
+
+```
+xpath=//div[@class='notify-list-wrap']//div[@class='notify-item'][last()]//button[2]
+
+# 倒數第二個
+xpath=//div[@class='notify-list-wrap']//div[@class='notify-item'][last()-1]//button[2]
+```
+
 * 定址
 ```
 xpath=(.//*[normalize-space(text()) and normalize-space(.)='取消'])[2]/following::span[1]
