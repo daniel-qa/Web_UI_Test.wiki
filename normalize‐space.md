@@ -34,5 +34,16 @@
 //a[@id='vertab' and contains(text(),'货运表现') and not(contains(text(),'非货运表现'))]
 ```
 
-
 这个时候就可以了
+
+**有没有更简单的方法呢**，各种语言里面都有**去除前后空格的方法**，难道xpath没有吗？
+
+答案是：有
+
+**normalize-space这个方法就可以去除文本中的前后空格和回车**，所以这样写
+
+```
+//a[normalize-space(text())='货运表现']
+```
+
+就可以了。
