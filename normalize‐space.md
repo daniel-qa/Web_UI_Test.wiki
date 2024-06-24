@@ -10,3 +10,21 @@
 //a[text()='货运表现']
 ```
 ![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/normalize-space-%E7%AF%84%E4%BE%8B.png?raw=true)
+
+发现定位不了，因为文本“货运表现”的前后有空格和换行，那么用包含文本的xpath试试
+
+```
+//a[contains(text(),'货运表现')]
+```
+但是这个菜单中还有个**“非货运表现”**，文本也包含“货运表现”，显然不行
+
+![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/normalize-space-%E7%AF%84%E4%BE%8B2.png?raw=true)
+
+换成这个试试
+
+```
+//a[contains(text(),'货运表现') and not(contains(text(),'非货运表现'))]
+```
+
+![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/normalize-space-%E7%AF%84%E4%BE%8B3.png?raw=true)
+
