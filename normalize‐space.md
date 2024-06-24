@@ -1,5 +1,8 @@
 # normalize-space  
 
+
+normalize-space(text())，會把文本中所有的文字去空白和換行，如果反回空字串，又接 and 條件的話，就會跳過該個元素
+
 [#](https://blog.csdn.net/zhusongziye/article/details/89436151)
 
 * XPATH 範例
