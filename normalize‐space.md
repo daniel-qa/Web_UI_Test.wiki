@@ -28,3 +28,11 @@
 
 ![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/normalize-space-%E7%AF%84%E4%BE%8B3.png?raw=true)
 
+
+发现匹配到了多个，原来页面其他地方还有符合这个条件的，前面说了，这个菜单里面的几个项都有共同的id,那么加上id的条件试试
+```
+//a[@id='vertab' and contains(text(),'货运表现') and not(contains(text(),'非货运表现'))]
+```
+
+
+这个时候就可以了
