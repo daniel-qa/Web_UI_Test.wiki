@@ -3,7 +3,7 @@
 following 抓取目前節點之後的元素
 
 ```
-xpath=(.//*[normalize-space(text())='Cancel'] or normalize-space(text())='取消'])[3]/following::button[1]
+xpath=(.//*[normalize-space(text())='Cancel' or normalize-space(text())='取消'])[3]/following::button[1]
 ```
 
 EX:
