@@ -23,6 +23,3 @@ Preceding-sibling Axis
 Attribute Axis
 Namespace Axis
 ```
-Each axis contains various nodes that depend on the current node. An XPath axis is a collection of nodes that satisfy the current navigation criteria.
-
-
