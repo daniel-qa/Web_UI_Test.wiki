@@ -1,6 +1,6 @@
 # XPath Selector
 
-## [normalize-space]
+## [normalize-space](https://github.com/daniel-qa/Web_UI_Test/wiki/normalize%E2%80%90space)
 
 * 選取最後一個元件
 
