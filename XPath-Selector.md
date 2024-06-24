@@ -2,7 +2,7 @@
 
 ## [normalize-space](https://github.com/daniel-qa/Web_UI_Test/wiki/normalize%E2%80%90space)
 
-## [following](https://github.com/daniel-qa/Web_UI_Test/wiki/following)
+## [following-sibling](https://github.com/daniel-qa/Web_UI_Test/wiki/following-sibling)
 
 
 * 選取最後一個元件
