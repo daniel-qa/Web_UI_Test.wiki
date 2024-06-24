@@ -3,6 +3,11 @@
 
 normalize-space(text())，會把文本中所有的文字去空白和換行，如果反回空字串，又接 and 條件的話，就會跳過該個元素: 即確保不是空字串
 
+```
+//a[normalize-space(text())='货运表现']
+```
+首先选择所有的 <a> 元素，然后使用 normalize-space(text()) 来获取每个 <a> 元素下的文本内容，去除首尾空白并规范化。接着它检查规范化后的文本内容是否等于 '货运表现'。
+
 
 [#](https://blog.csdn.net/zhusongziye/article/details/89436151)
 
