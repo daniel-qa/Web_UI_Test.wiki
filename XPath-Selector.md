@@ -1,6 +1,6 @@
 # XPath Selector
 
-## 進階 
+## [normalize-space]
 
 * 選取最後一個元件
 
