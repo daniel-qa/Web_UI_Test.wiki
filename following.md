@@ -1,0 +1,10 @@
+# following
+
+EX:
+
+```
+//div[[@class](http://twitter.com/class)=”nav-fill”]/following::div[2]
+//div[[@class](http://twitter.com/class)=”nav-fill”]/following::div[[@class](http://twitter.com/class)=”nav-search-submit nav-sprite”]
+```
+
+![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/following%20%E7%AF%84%E4%BE%8B.webp)
