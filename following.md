@@ -1,6 +1,6 @@
 # following
 
-following 抓取目前節點下一級別的元素
+following 抓取目前節點之後的元素
 
 EX:
 
