@@ -2,6 +2,7 @@
 
 #1) Ancestor
 
+
 **Agenda**: To identify the ancestor element from the context node.
 
 **XPath#1**: //div[@class=’Mammal’]/ancestor::div
