@@ -9,3 +9,8 @@
 **XPath#1**: //div[@class=’Mammal’]/child::div
 
 ![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/child-axis.png?raw=true)
+
+
+**XPath#1** helps to identify all the children of context node “Mammal”. If you want to get the specific child element, please use XPath#2.
+
+**XPath#2:** //div[@class=’Mammal’]/child::div[@class=’Herbivore’]/h5
