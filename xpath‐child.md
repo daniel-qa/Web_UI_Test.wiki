@@ -2,6 +2,10 @@
 
 [#](https://www.softwaretestinghelp.com/xpath-axes-tutorial/)
 
+```
+「child axis」選擇直接的子節點，而「following-sibling axis」則選擇同級中在指定節點之後的節點。
+```
+
 **#3) Child**
 
 **Agenda**: To identify the child of context node “Mammal”.
