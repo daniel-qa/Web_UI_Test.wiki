@@ -25,3 +25,10 @@ Preceding-sibling Axis
 Attribute Axis
 Namespace Axis
 ```
+
+* 說明
+
+```
+「child axis」選擇直接的子節點，而「following-sibling axis」則選擇同級中在指定節點之後的節點。
+```
+
