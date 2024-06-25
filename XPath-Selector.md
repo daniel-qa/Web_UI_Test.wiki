@@ -6,6 +6,8 @@
 
 ## [following](https://github.com/daniel-qa/Web_UI_Test/wiki/following)
 
+## [child](https://github.com/daniel-qa/Web_UI_Test/wiki/xpath%E2%80%90child)
+
 * 選取最後一個元件
 
 ```
