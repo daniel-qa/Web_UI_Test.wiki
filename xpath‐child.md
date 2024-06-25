@@ -13,6 +13,10 @@
 
 **XPath#1** helps to identify all the children of context node “Mammal”. If you want to get the specific child element, please use XPath#2.
 
-**XPath#2:** //div[@class=’Mammal’]/child::div[@class=’Herbivore’]/h5
+**XPath#2:** 
+
+```
+//div[@class=’Mammal’]/child::div[@class=’Herbivore’]/h5
+```
 
 ![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/child-axis-example.png?raw=true)
