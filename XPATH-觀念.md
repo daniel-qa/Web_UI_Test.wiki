@@ -32,5 +32,5 @@ Namespace Axis
 「child axis」選擇直接的子節點，而「following-sibling axis」則選擇同級中在指定節點之後的節點。
 ```
 ```
-Following axis 是選擇某個節點之後的所有節點，不限於同級
+「Following axis」 是選擇某個節點之後的所有節點，不限於同級
 ```
