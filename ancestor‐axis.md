@@ -2,9 +2,9 @@
 
 #1) Ancestor
 
-Agenda: To identify the ancestor element from the context node.
+**Agenda**: To identify the ancestor element from the context node.
 
-XPath#1: //div[@class=’Mammal’]/ancestor::div
+**XPath#1**: //div[@class=’Mammal’]/ancestor::div
 
 ![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/ancestor-axis.png?raw=true)
 
