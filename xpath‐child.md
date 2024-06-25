@@ -2,7 +2,7 @@
 
 [#](https://www.softwaretestinghelp.com/xpath-axes-tutorial/)
 
-#3) Child
+**#3) Child**
 
 **Agenda**: To identify the child of context node “Mammal”.
 
