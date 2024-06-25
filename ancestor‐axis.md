@@ -17,3 +17,9 @@ The XPath “//div[@class=’Mammal’]/ancestor::div” throws two matching nod
 * Animal as it the parent of the parent of “Mammal”, hence it is considered an ancestor.
 
 Now, we only need to identify one element which is the “Animal” class. We can use the XPath as mentioned below.
+
+```
+XPath#2: //div[@class='Mammal']/ancestor::div[@class='Animal']
+```
+
+![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/ancestor-axis-example.png?raw=true)
