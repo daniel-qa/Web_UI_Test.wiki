@@ -1,6 +1,13 @@
 # following
 
-following 抓取目前節點之後的元素
+* following 再接 following
+
+```
+xpath=//*[@class='evaluation-question-main']/following::i[contains(@class,'ivu-icon-ios-close')][1]/following::button[2]
+```
+
+
+**following 抓取目前節點之後的元素**
 
 ```
 xpath=(.//*[normalize-space(text())='Cancel' or normalize-space(text())='取消'])[3]/following::button[1]
