@@ -3,7 +3,7 @@
 * following 再接 following
 
 ```
-xpath=//*[@class='evaluation-question-main']/following::i[contains(@class,'ivu-icon-ios-close')][1]/following::button[2]
+//*[@class='evaluation-question-main']/following::i[contains(@class,'ivu-icon-ios-close')][1]/following::button[2]
 ```
 
 
