@@ -30,3 +30,11 @@ driver.get("https://www.example.com")
 ```
 pip install --upgrade selenium
 ```
+
+## 小結：
+
+1 . 確認您的 Chrome 版本。
+2 . 下載與您的 Chrome 版本匹配的 ChromeDriver。
+3 . 更新程式中的 ChromeDriver 路徑或使用 webdriver-manager 自動管理。
+
+這些方法應該能夠解決您在 Chrome 更新後無法使用 Selenium 的問題。
