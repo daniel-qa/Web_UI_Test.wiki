@@ -42,4 +42,6 @@ pip install --upgrade selenium
 
 ***
 
-* [chrome 下載](https://googlechromelabs.github.io/chrome-for-testing/)
+* [Chrome 下載](https://googlechromelabs.github.io/chrome-for-testing/)
+
+* [Chrome Driver](https://sites.google.com/chromium.org/driver/downloads)
