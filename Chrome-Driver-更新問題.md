@@ -10,3 +10,23 @@
 ```
 pip install webdriver-manager
 ```
+
+然後在程式中使用：
+
+```
+from selenium import webdriver
+from webdriver_manager.chrome import ChromeDriverManager
+
+driver = webdriver.Chrome(ChromeDriverManager().install())
+driver.get("https://www.example.com")
+```
+
+**這樣，webdriver-manager 會自動下載和安裝與您當前 Chrome 版本匹配的 ChromeDriver。**
+
+## 確認 Selenium 和 ChromeDriver 版本兼容
+
+在某些情況下，可能需要確保您使用的 Selenium 版本與 ChromeDriver 和 Chrome 瀏覽器的版本兼容。您可以通過以下命令更新 Selenium：
+
+```
+pip install --upgrade selenium
+```
