@@ -38,3 +38,8 @@ pip install --upgrade selenium
 3 . 更新程式中的 ChromeDriver 路徑或使用 webdriver-manager 自動管理。
 
 這些方法應該能夠解決您在 Chrome 更新後無法使用 Selenium 的問題。
+
+
+***
+
+* [chrome 下載](https://googlechromelabs.github.io/chrome-for-testing/)
