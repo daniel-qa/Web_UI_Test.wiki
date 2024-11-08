@@ -2,7 +2,7 @@
 
 對於版本115 及更高版本
 
-從 M115 開始，ChromeDriver 發布流程與 Chrome 整合。每個發布管道（穩定版、測試版、開發版、金絲雀版）的最新 Chrome + ChromeDriver 版本可在[Chrome 測試版 (CfT) 可用性儀表板](https://googlechromelabs.github.io/chrome-for-testing/)中取得。因此，您可能不再需要選擇版本 - 您可以選擇任何可用的 CfT 版本，然後只需下載相應版本的 ChromeDriver 二進位。
+**從 M115 開始，ChromeDriver 發布流程與 Chrome 整合**。每個發布管道（穩定版、測試版、開發版、金絲雀版）的最新 Chrome + ChromeDriver 版本可在[Chrome 測試版 (CfT) 可用性儀表板](https://googlechromelabs.github.io/chrome-for-testing/)中取得。因此，您可能不再需要選擇版本 - 您可以選擇任何可用的 CfT 版本，然後只需下載相應版本的 ChromeDriver 二進位。
 
 ***
 
