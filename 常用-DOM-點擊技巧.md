@@ -9,9 +9,9 @@
 ```
 ${result} =  Run Keyword And Ignore Error  <keyword>  [<arguments>]
 ```
-<keyword>: 要运行的关键字。
+< keyword> : 要运行的关键字。
 
-[<arguments>]: 传递给关键字的参数。
+[ < arguments > ] : 传递给关键字的参数。
 
 Run Keyword And Ignore Error 会返回一个两部分的元组：
 
