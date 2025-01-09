@@ -3,7 +3,7 @@
 
 ## Run Keyword And Ignore Error
 
-Run Keyword And Ignore Error 是 Robot Framework 中的一个关键字，用于执行指定的关键字，并在关键字执行失败时不会抛出错误。它通常用于处理可能失败的操作，同时记录运行结果。
+**Run Keyword And Ignore Error 是 Robot Framework 中的一个关键字，用于执行指定的关键字，并在关键字执行失败时不会抛出错误。它通常用于处理可能失败的操作，同时记录运行结果。**
 
 用法
 ```
