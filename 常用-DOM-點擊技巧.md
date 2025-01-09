@@ -37,3 +37,26 @@ Handle Failure Example
 Result: FAIL
 Output: '1' != '2'
 ```
+
+### 示例 2: 条件处理
+
+```
+*** Test Cases ***
+Conditional Handling Example
+    ${result} =  Run Keyword And Ignore Error  Should Be Equal  1  1
+    Run Keyword If  '${result[0]}' == 'PASS'  Log  Test Passed
+    Run Keyword If  '${result[0]}' == 'FAIL'  Log  Test Failed
+```
+
+### 示例 3: 实际使用场景
+
+当测试用例中某些操作的失败不会影响后续执行时，可以使用此关键字。例如：
+
+```
+*** Test Cases ***
+Proceed Even If Failure
+    ${result} =  Run Keyword And Ignore Error  Click Button  invalid_button_locator
+    Log  Button click status: ${result[0]}
+    Log  Continuing with test execution...
+```
+即使 Click Button 失败，测试仍然会继续执行。
