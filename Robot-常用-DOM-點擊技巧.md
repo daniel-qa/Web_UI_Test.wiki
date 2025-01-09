@@ -60,3 +60,11 @@ Proceed Even If Failure
     Log  Continuing with test execution...
 ```
 即使 Click Button 失败，测试仍然会继续执行。
+
+
+## Wait Until Element Is Visible
+
+```
+# 等待下一题按钮出现，等待时间为10秒
+Wait Until Element Is Visible    css=.pageCtl2 button:nth-child(2)    timeout=10s
+```
