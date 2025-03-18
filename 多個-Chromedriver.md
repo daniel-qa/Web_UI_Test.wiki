@@ -1,5 +1,6 @@
 # 多個 Chromedriver
 
+* [開始使用 ChromeDriver](https://developer.chrome.com/docs/chromedriver/get-started?hl=zh-tw)
 
 * 如果 **ChromeDriver 是 全局安裝 的，即安裝在系統的 PATH 環境變數 中，那麼 where chromedriver 列出的路徑會是全局的安裝位置**。
 
