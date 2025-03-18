@@ -15,6 +15,15 @@
 [https://googlechromelabs.github.io/chrome-for-testing](https://googlechromelabs.github.io/chrome-for-testing)
 
 
+
+* **配置 Katalon Recorder 使用自定義的 ChromeDriver：**
+
+打開 Katalon Recorder，然後在設定中找到 ChromeDriver 的配置選項。
+
+配置 Katalon 使用你下載的 ChromeDriver 路徑。
+
+
+
 ***
 
 對於版本115 及更高版本
