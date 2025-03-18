@@ -1,5 +1,22 @@
 # Chrome Driver 更新問題
 
+## 如何更新 ChromeDriver？
+
+最簡單的方法是：
+
+刪除舊版 chromedriver。
+
+從 Chrome for Testing 下載對應版本，或使用 npm install chromedriver 自動更新。
+
+你可以從 Chrome for Testing (CfT) 官方網站下載最新的 ChromeDriver：
+
+🔗 Chrome for Testing 下載網址：
+
+[https://googlechromelabs.github.io/chrome-for-testing](https://googlechromelabs.github.io/chrome-for-testing)
+
+
+***
+
 對於版本115 及更高版本
 
 **從 M115 開始，ChromeDriver 發布流程與 Chrome 整合**。
