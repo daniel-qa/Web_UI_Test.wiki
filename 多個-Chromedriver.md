@@ -45,3 +45,9 @@ def open_browser():
 if __name__ == "__main__":
     open_browser()
 ```
+
+## Chromedriver 的位置
+
+一般放在跟 Chrome 相同的位置，比較單純
+
+![](https://github.com/daniel-qa/Web_UI_Test/blob/master/PIC/Chrome%E7%9A%84%E4%BD%8D%E7%BD%AE.png?raw=true)
