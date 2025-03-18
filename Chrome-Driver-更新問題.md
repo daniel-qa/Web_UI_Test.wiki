@@ -8,7 +8,7 @@
 
 從 Chrome for Testing 下載對應版本，或使用 npm install chromedriver 自動更新。
 
-你可以從 Chrome for Testing (CfT) 官方網站下載最新的 ChromeDriver：
+**你可以從 Chrome for Testing (CfT) 官方網站下載最新的 ChromeDriver：**
 
 🔗 Chrome for Testing 下載網址：
 
