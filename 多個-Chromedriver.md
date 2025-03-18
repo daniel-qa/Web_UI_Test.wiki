@@ -10,3 +10,38 @@
 
 
 * **where chromedriver** 列出的路徑是基於你的 PATH 環境變數，通常是**全局安裝的位置**。
+
+## 基本的 Web Driver 檢測
+
+使用 python ，用 web driver 開啟 Browser
+
+```
+from selenium import webdriver
+
+def open_browser():
+    """
+    開啟 Chrome 瀏覽器
+    """
+    try:
+        # 選擇瀏覽器驅動程式 (例如 Chrome)
+        driver = webdriver.Chrome()
+
+        # 你可以在這裡添加其他操作，例如打開特定網頁
+        driver.get("https://www.example.com")
+
+        print("瀏覽器已成功開啟！")
+
+        # 保持瀏覽器開啟，直到手動關閉
+        input("按下 Enter 鍵關閉瀏覽器...")
+
+    except Exception as e:
+        print(f"開啟瀏覽器時發生錯誤：{e}")
+
+    finally:
+        # 確保在任何情況下都關閉瀏覽器
+        if 'driver' in locals():
+            driver.quit()
+
+if __name__ == "__main__":
+    open_browser()
+```
